@@ -1,0 +1,38 @@
+name: book_explorer
+description: "Book Explorer is a Flutter app for browsing books, viewing details, and saving favorites."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0 # Mình chỉnh lại version SDK phổ biến hiện tại để tránh lỗi, nếu máy bạn dùng bản mới hơn thì giữ nguyên
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- ĐÃ SỬA: Các thư viện dưới đây được đưa ra thẳng hàng với flutter ---
+
+  # Thư viện gọi API
+  http: ^1.2.0
+  # Thư viện quản lý trạng thái
+  provider: ^6.1.1
+  # Thư viện load ảnh từ internet
+  cached_network_image: ^3.3.1
+
+  # The following adds the Cupertino Icons font to your application.
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices.
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
